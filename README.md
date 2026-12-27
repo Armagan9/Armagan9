@@ -1,20 +1,32 @@
-[![MasterHead](http://avatars.mds.yandex.net/i?id=fd3fab716fe638f4541567fe702a7c8d90737ac9-11908978-images-thumbs&n=13)
+<div align="center">
 
-Software engineering student at Celal Bayar University
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C7DA0&height=200&section=header&text=Arma%C4%9Fan%20Topal&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineering%20Student&descSize=18&descAlignY=58" alt="Armağan Topal - Software Engineering Student" />
 
-- Şu anda **java üzerinde çalışıyorum**- Şu anda **java,c++**- 🔭 🌱 📫 Bana nasıl ulaşılır? **armagantopaltc@gmail.com**
+<a href="mailto:armagantopaltc@gmail.com"><img src="https://img.shields.io/badge/E--posta-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-posta" /></a>
+<a href="https://www.linkedin.com/in/LINKEDIN-KULLANICI-ADIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="https://instagram.com/4rmagann"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 
+</div>
 
+## 👋 Merhaba, ben Armağan
 
-<h3 align="left">Connect with me:</h3><p align="left">
-<a href="https://linkedin.com/in/armağan topal" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="armağan topal" height="30" width="40" /></a>
+Celal Bayar Üniversitesi'nde yazılım mühendisliği öğrencisiyim.
 
-<a href="https://instagram.com/4rmagann" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="4rmagann" height="30" width="40" /></a></p><h3 align="left">Diller ve Araçlar:</h3>
+- 🔭 Şu anda **Java** üzerinde çalışıyorum
+- 🌱 **Java** ve **C++** öğreniyorum
+- 📫 Bana ulaşın: **armagantopaltc@gmail.com**
 
+## 🛠️ Diller ve Araçlar
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,cpp,c" alt="Java, C++, C" />
+</p>
 
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> </p>
+## 📊 GitHub İstatistikleri
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=armagan9&show_icons=true&locale=en&layout=compact" alt="armagan9" /></p><p>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=armagan9&show_icons=true&hide_border=true&theme=tokyonight&locale=tr" alt="GitHub istatistikleri" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=armagan9&layout=compact&hide_border=true&theme=tokyonight&locale=tr" alt="En çok kullanılan diller" />
+</p>
 
-&nbsp; <img align="center" src="https://github-readme-stats.vercel.app/api?username=armagan9&show_icons=true&locale=en" alt="armagan9" /></p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C7DA0&height=100&section=footer" alt="" />
